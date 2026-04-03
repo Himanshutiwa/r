@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Abdul Wahid Gallery - Photos of our shop, products, and services in Lucknow.">
+  <title>Gallery | Abdul Wahid</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="nav-placeholder"></div>
+
+<!-- Page Header -->
+<div class="page-header">
+  <div class="breadcrumb"><a href="index.html">Home</a><i class="fas fa-chevron-right"></i>Gallery</div>
+  <h1>Our <span>Gallery</span></h1>
+  <p>A visual look at our store, products, and services</p>
+</div>
+
+<!-- ===== GALLERY ===== -->
+<section class="gallery-section">
+  <div class="section-header reveal">
+    <div class="section-tag">Visual Showcase</div>
+    <h2 class="section-title">Explore Our <span>World</span></h2>
+    <p class="section-desc">Browse through our store, products, and completed works. Click any image to view in full screen.</p>
+  </div>
+
+  <div class="gallery-filter reveal">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="digital">Digital Services</button>
+    <button class="filter-btn" data-filter="accessories">Accessories</button>
+    <button class="filter-btn" data-filter="repair">Repair & Parts</button>
+    <button class="filter-btn" data-filter="shop">Our Shop</button>
+  </div>
+
+  <div class="gallery-grid">
+    <div class="gallery-item" data-category="digital">
+      <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&q=80" alt="Digital Signature Services">
+      <div class="gallery-overlay"><i class="fas fa-expand-arrows-alt"></i></div>
+    </div>
+    <div class="gallery-item" data-category="accessories">
+      <img src="https://images.unsplash.com/photo-1583394293214-0b3b3a4e4f25?w=600&q=80" alt="Mobile Accessories Display">
+      <div class="gallery-overlay"><i class="fas fa-expand-arrows-alt"></i></div>
+    </div>
+    <div class="gallery-item" data-category="repair">
+      <img src="https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?w=600&q=80" alt="Phone LCD Repair">
+      <div class="gallery-overlay"><i class="fas fa-expand-arrows-alt"></i></div>
+    </div>
+    <div class="gallery-item" data-category="shop">
+      <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=600&q=80" alt="Shop Interior">
+      <div class="gallery-overlay"><i class="fas fa-expand-arrows-alt"></i></div>
+    </div>
+    <div class="gallery-item" data-category="accessories">
+      <img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600&q=80" alt="Earphones Collection">
+      <div class="gallery-overlay"><i class="fas fa-expand-arrows-alt"></i></div>
+    </div>
+    <div class="gallery-item" data-category="repair">
+      <img src="https://images.unsplash.com/photo-1556741533-6e6a62bd8b49?w=600&q=80" alt="Phone Repair Workbench">
+      <div class="gallery-overlay"><i class="fas fa-expand-arrows-alt"></i></div>
+    </div>
+    <div class="gallery-item" data-category="digital">
+      <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&q=80" alt="PAN Card Documentation">
+      <div class="gallery-overlay"><i class="fas fa-expand-arrows-alt"></i></div>
+    </div>
+    <div class="gallery-item" data-category="accessories">
+      <img src="https://images.unsplash.com/photo-1512054502232-10a0a035d672?w=600&q=80" alt="Phone Cases Collection">
+      <div class="gallery-overlay"><i class="fas fa-expand-arrows-alt"></i></div>
+    </div>
+    <div class="gallery-item" data-category="shop">
+      <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&q=80" alt="Customer Service">
+      <div class="gallery-overlay"><i class="fas fa-expand-arrows-alt"></i></div>
+    </div>
+    <div class="gallery-item" data-category="accessories">
+      <img src="https://images.unsplash.com/photo-1616763355548-1b606f439f86?w=600&q=80" alt="Chargers & Cables">
+      <div class="gallery-overlay"><i class="fas fa-expand-arrows-alt"></i></div>
+    </div>
+    <div class="gallery-item" data-category="repair">
+      <img src="https://images.unsplash.com/photo-1590736704728-f4730bb30770?w=600&q=80" alt="Mobile Parts">
+      <div class="gallery-overlay"><i class="fas fa-expand-arrows-alt"></i></div>
+    </div>
+    <div class="gallery-item" data-category="shop">
+      <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=600&q=80" alt="Shop Display">
+      <div class="gallery-overlay"><i class="fas fa-expand-arrows-alt"></i></div>
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose"><i class="fas fa-times"></i></button>
+  <button class="lightbox-nav lightbox-prev" id="lightboxPrev"><i class="fas fa-chevron-left"></i></button>
+  <img class="lightbox-img" id="lightboxImg" src="" alt="">
+  <button class="lightbox-nav lightbox-next" id="lightboxNext"><i class="fas fa-chevron-right"></i></button>
+  <div class="lightbox-caption" id="lightboxCaption"></div>
+</div>
+
+<!-- CTA -->
+<div class="cta-banner">
+  <h2 class="reveal">Like What You See?</h2>
+  <p class="reveal">Visit our store in person or contact us to learn more about any of our products and services.</p>
+  <div class="cta-buttons reveal">
+    <a href="contact.html" class="btn-white"><i class="fas fa-store"></i> Visit Us</a>
+    <a href="services.html" class="btn-outline-white"><i class="fas fa-list"></i> Our Services</a>
+  </div>
+</div>
+
+<div id="footer-placeholder"></div>
+<script src="js/components.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
